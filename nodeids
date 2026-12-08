@@ -1,0 +1,12 @@
+[
+  "tests/test_booking.py::test_appointment_outside_working_hours",
+  "tests/test_booking.py::test_duplicate_doctor_appointment",
+  "tests/test_booking.py::test_empty_doctor_name",
+  "tests/test_booking.py::test_empty_patient_name",
+  "tests/test_booking.py::test_invalid_age",
+  "tests/test_booking.py::test_invalid_date_format",
+  "tests/test_booking.py::test_invalid_department",
+  "tests/test_booking.py::test_past_appointment_date",
+  "tests/test_booking.py::test_successful_booking",
+  "tests/test_booking.py::test_view_empty_appointments"
+]
